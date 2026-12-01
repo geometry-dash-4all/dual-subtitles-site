@@ -1,93 +1,355 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Dual Subtitles for Safari — Bilingual Video Captions, Flashcards &amp; Shadowing Lab</title>
-  <meta name="description" content="Watch YouTube and web videos in Safari on Mac, iPhone, and iPad with simultaneous dual-language subtitles, tap-to-save flashcards, A-B repeat, and Anki CSV export—100% local.">
-  <link rel="stylesheet" href="style.css">
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Dual Subtitles for Safari — Bilingual Captions, Transcript Search &amp; Anki Flashcards</title>
+  <meta name="description" content="Watch YouTube and web videos in Safari on Mac, iPhone, and iPad with simultaneous dual-language subtitles, live transcript search, A-B repeat, Anki TSV/CSV &amp; Markdown Study Notes export — 100% on-device." />
+  <link rel="canonical" href="https://geometry-dash-4all.github.io/dual-subtitles-site/" />
+  <meta property="og:title" content="Dual Subtitles for Safari — Bilingual Video Captions &amp; Flashcards" />
+  <meta property="og:description" content="Stack two synchronized subtitle languages over Safari videos, search transcripts live, save vocabulary flashcards, and export Anki TSV or Study Notes .md — 100% on-device." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://geometry-dash-4all.github.io/dual-subtitles-site/" />
+  <meta property="og:image" content="https://geometry-dash-4all.github.io/dual-subtitles-site/og-image.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Dual Subtitles for Safari — Bilingual Captions &amp; Flashcards" />
+  <meta name="twitter:image" content="https://geometry-dash-4all.github.io/dual-subtitles-site/og-image.png" />
+  <link rel="icon" type="image/png" href="icon.png" />
+  <link rel="stylesheet" href="style.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Dual Subtitles for Safari",
+    "operatingSystem": "macOS, iOS, iPadOS",
+    "applicationCategory": "EducationalApplication",
+    "offers": {
+      "@type": "Offer",
+      "price": "4.99",
+      "priceCurrency": "USD"
+    },
+    "url": "https://geometry-dash-4all.github.io/dual-subtitles-site/",
+    "image": "https://geometry-dash-4all.github.io/dual-subtitles-site/og-image.png",
+    "description": "100% on-device Safari Web Extension and native Companion App for simultaneous dual-language subtitles, live transcript search, shadowing A-B loop, and Anki TSV / Study Notes Markdown export."
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Does Dual Subtitles track my browsing history or watched videos?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No. Dual Subtitles for Safari operates 100% locally on your Mac, iPhone, or iPad. Subtitle parsing, timestamp alignment, transcript search, flashcards, and exports never leave your device."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Which video sites and subtitle formats are supported?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Dual Subtitles supports desktop and mobile m.youtube.com captions (including auto-translated secondary tracks on single-caption videos), HTML5 video textTracks, and any local .srt or .vtt subtitle files."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Is Dual Subtitles a one-time purchase?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. Dual Subtitles for Safari is a single one-time Universal Purchase covering macOS, iOS, and iPadOS with no recurring fees — and includes both the Safari Web Extension and full native SwiftUI Companion App."
+        }
+      }
+    ]
+  }
+  </script>
 </head>
 <body>
-  <header class="nav">
-    <div class="container nav-inner">
-      <a class="brand" href="index.html">
-        <img src="icon.png" alt="Dual Subtitles for Safari icon" class="brand-img">
+  <div class="wrap">
+    <header class="nav">
+      <a class="nav-brand" href="./">
+        <img src="icon.png" alt="Dual Subtitles icon" />
         <span>Dual Subtitles</span>
       </a>
       <nav class="nav-links">
-        <a href="index.html">Home</a>
+        <a href="./" class="active">Home</a>
+        <a href="#features">Features</a>
+        <a href="#aligner-demo">SRT/VTT Aligner</a>
         <a href="support.html">Support</a>
-        <a href="privacy.html">Privacy Policy</a>
+        <a href="privacy.html">Privacy</a>
       </nav>
-    </div>
-  </header>
+    </header>
 
-  <section class="hero">
-    <div class="container hero-inner">
-      <span class="badge">Universal Safari Extension • Mac, iPhone &amp; iPad</span>
+    <section class="hero">
+      <div class="pill">Safari Web Extension • Mac, iPhone &amp; iPad</div>
       <h1>Watch Safari Videos with Simultaneous Dual Subtitles</h1>
       <p class="lead">
-        Display two synchronized subtitle languages over YouTube and HTML5 videos, tap any word to save contextual flashcards, practice speaking with A-B line repeat and auto-pause, and export Anki CSV—100% locally on your Apple device.
+        Stack two synchronized subtitle languages over YouTube and HTML5 videos, search bilingual transcripts live, tap any word to save flashcards, and export Anki TSV or Markdown Study Notes — 100% on-device.
       </p>
-      <div class="hero-cta">
-        <a class="btn btn-primary" href="support.html">Setup &amp; Quick Start Guide</a>
-        <a class="btn btn-secondary" href="privacy.html">100% Local Privacy Policy</a>
+      <div class="cta-row">
+        <a class="btn primary" href="support.html#install">Get Dual Subtitles for Safari</a>
+        <a class="btn secondary" href="#aligner-demo">Try Live Cue Aligner</a>
       </div>
-    </div>
-  </section>
-
-  <section class="section">
-    <div class="container">
-      <h2>Built for Active Language Immersion in Safari</h2>
-      <p class="sub">Every tool you need to learn from real videos—included in a single one-time universal purchase.</p>
-      <div class="grid">
-        <article class="card">
-          <h3>Simultaneous &amp; Auto-Translated Captions</h3>
-          <p>Stack primary and secondary subtitle lines over desktop &amp; mobile <code>m.youtube.com</code> videos (auto-translating single-track videos automatically), HTML5 tracks, or local <code>.srt</code> / <code>.vtt</code> files with <code>-5s..+5s</code> sync offset.</p>
-        </article>
-        <article class="card">
-          <h3>Quick Word Glossary &amp; Native Bridge</h3>
-          <p>Tap any word in Latin, Vietnamese, Japanese, Korean, Chinese, Spanish, French, or German cues to auto-pause, inspect paired sentences side-by-side, and send flashcards straight into the companion app.</p>
-        </article>
-        <article class="card">
-          <h3>A-B Repeat &amp; Shadowing Auto-Pause</h3>
-          <p>Step cue-by-cue with <span class="kbd">A</span> / <span class="kbd">D</span>, replay with <span class="kbd">R</span>, loop lines with <span class="kbd">L</span>, or pause automatically after each subtitle cue with <span class="kbd">S</span>.</p>
-        </article>
-        <article class="card">
-          <h3>Interactive Transcript Sidebar</h3>
-          <p>Search every bilingual line across the video and tap any timestamped row to jump directly to that moment.</p>
-        </article>
-        <article class="card">
-          <h3>One-Tap Anki CSV &amp; TSV Export</h3>
-          <p>Export your saved vocabulary deck with word, translation note, primary sentence, secondary sentence, video title, and timestamp ready for Anki.</p>
-        </article>
-        <article class="card">
-          <h3>Full Native Companion App</h3>
-          <p>Practice built-in English/Japanese, English/Spanish, and English/Vietnamese lessons in Bilingual Lab, align two <code>.srt</code>/<code>.vtt</code> files in the native Merger, and study Flip Flashcards offline.</p>
-        </article>
+      <div class="trust-bar">
+        <span>✓ 100% On-Device Processing</span>
+        <span>✓ Data Not Collected</span>
+        <span>✓ One-Time Universal Purchase</span>
+        <span>✓ 16 Languages &amp; Anki Export</span>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <section class="section alt">
-    <div class="container">
-      <h2>Private by Design — Data Not Collected</h2>
-      <ul class="checklist">
-        <li><strong>Zero Accounts &amp; Zero Tracking:</strong> No login required, no analytics SDKs, no remote servers, and no browsing history collected.</li>
-        <li><strong>100% On-Device Processing:</strong> Subtitle parsing, timestamp alignment, word tokenization, flashcards, and Anki CSV exports stay strictly on your Mac, iPhone, and iPad.</li>
-        <li><strong>One-Time Universal Purchase:</strong> Pay once ($4.99) to unlock both the Safari Web Extension and native Companion App across macOS, iOS, and iPadOS.</li>
-      </ul>
-    </div>
-  </section>
+    <!-- 3-Column Screenshot Showcase -->
+    <section style="margin:24px 0 44px;display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:18px;">
+      <figure class="card" style="margin:0;padding:14px;">
+        <img src="assets/preview-1.jpg" alt="Dual Subtitles Safari Extension Overlay and 3-Tab Controls" style="width:100%;height:auto;border-radius:12px;display:block;" loading="lazy" />
+        <figcaption style="margin-top:10px;font-size:13.5px;font-weight:650;color:var(--muted);">Safari Extension: Simultaneous Dual Subtitles &amp; 3-Tab Controls</figcaption>
+      </figure>
+      <figure class="card" style="margin:0;padding:14px;">
+        <img src="assets/preview-2.jpg" alt="Appearance Customization, Vocabulary Flashcards, Anki TSV & Study Notes Export" style="width:100%;height:auto;border-radius:12px;display:block;" loading="lazy" />
+        <figcaption style="margin-top:10px;font-size:13.5px;font-weight:650;color:var(--muted);">Appearance Presets, Anki TSV &amp; Markdown Study Notes Export</figcaption>
+      </figure>
+      <figure class="card" style="margin:0;padding:14px;">
+        <img src="assets/preview-3.jpg" alt="Dual Subtitles Native Companion App on iPhone and iPad" style="width:100%;height:auto;border-radius:12px;display:block;" loading="lazy" />
+        <figcaption style="margin-top:10px;font-size:13.5px;font-weight:650;color:var(--muted);">Native Companion App Included for Mac, iPhone &amp; iPad</figcaption>
+      </figure>
+    </section>
 
-  <footer class="footer">
-    <div class="container footer-inner">
-      <span>© 2026 Dual Subtitles for Safari</span>
-      <div class="footer-links">
+    <div id="features" class="section-head">
+      <h2>Six Immersion Tools Built for Safari</h2>
+      <p>Everything you need to turn real videos into active language practice — running privately on your Mac, iPhone, and iPad.</p>
+    </div>
+
+    <section class="grid-3">
+      <article class="card">
+        <div class="card-icon">💬</div>
+        <h3>Simultaneous &amp; Auto-Translated</h3>
+        <p>Stack two subtitle languages across desktop &amp; mobile <code>m.youtube.com</code>, HTML5 video tracks, or local <code>.srt</code> / <code>.vtt</code> files — automatically translating single-track videos.</p>
+      </article>
+      <article class="card">
+        <div class="card-icon">🔍</div>
+        <h3>Live Transcript Search &amp; Jump</h3>
+        <p>Filter bilingual lines in real time inside the Shadow DOM Transcript Drawer by word, phrase, or timestamp, and click any row to jump straight to that moment.</p>
+      </article>
+      <article class="card">
+        <div class="card-icon">✨</div>
+        <h3>Tap-to-Save Word Flashcards</h3>
+        <p>Smart tokenization across Latin, Vietnamese, Japanese, Korean, and Chinese lets you tap any word to auto-pause, inspect paired sentences, and save to your deck.</p>
+      </article>
+      <article class="card">
+        <div class="card-icon">🔁</div>
+        <h3>A-B Loop &amp; Shadowing Auto-Pause</h3>
+        <p>Step cue-by-cue with <span class="kbd">A</span> / <span class="kbd">D</span>, replay with <span class="kbd">R</span>, loop lines with <span class="kbd">L</span>, or pause cleanly at the end of every line with <span class="kbd">S</span>.</p>
+      </article>
+      <article class="card">
+        <div class="card-icon">📝</div>
+        <h3>Anki TSV, CSV &amp; Study Notes .md</h3>
+        <p>Export saved flashcards with translation notes, paired primary/secondary sentences, and timestamps as Anki-ready TSV/CSV or clean Markdown Study Notes.</p>
+      </article>
+      <article class="card">
+        <div class="card-icon">📱</div>
+        <h3>Native Companion Studio</h3>
+        <p>Includes Bilingual Subtitle Lab with built-in lessons, an offline SRT/VTT Timestamp Merger, Flip-Card study deck, and 8-language localized Safari popup UI.</p>
+      </article>
+    </section>
+
+    <!-- Live Interactive Bilingual SRT/VTT Cue Aligner & Sync Offset Previewer -->
+    <section id="aligner-demo" class="tool-box">
+      <div class="tool-head">
+        <div>
+          <h2>Interactive Bilingual SRT/VTT Cue Aligner &amp; Sync Previewer</h2>
+          <p style="margin:0;color:var(--muted);">Test our on-device alignment engine right in your browser: edit tracks, shift Secondary Sync Offset (<code>-5s..+5s</code>), filter cues, and export merged SRT.</p>
+        </div>
+        <button type="button" class="btn primary sm" id="btnExportMerged">Download Merged .SRT</button>
+      </div>
+
+      <div class="tool-grid">
+        <div class="tool-field">
+          <label for="demoPrimary">Primary Track (.SRT / .VTT)</label>
+          <textarea id="demoPrimary">1
+00:00:01,000 --> 00:00:04,500
+Early morning sunlight fills the quiet bamboo path.
+
+2
+00:00:05,000 --> 00:00:08,500
+Every small phrase becomes memorable in context.
+
+3
+00:00:09,000 --> 00:00:13,000
+Tap any word to build a personal flashcard.</textarea>
+        </div>
+        <div class="tool-field">
+          <label for="demoSecondary">Secondary Track (.SRT / .VTT)</label>
+          <textarea id="demoSecondary">WEBVTT
+
+00:00:01.600 --> 00:00:05.000
+早朝の光が静かな竹林の小道を照らします。
+
+00:00:05.500 --> 00:00:09.000
+文脈の中で聞くと短い表現も記憶に残ります。
+
+00:00:09.500 --> 00:00:13.400
+知らない単語をタップして単語カードを作れます。</textarea>
+        </div>
+      </div>
+
+      <div class="demo-controls">
+        <div class="sync-group">
+          <label for="demoSync" style="font-size:12.5px;font-weight:700;color:var(--muted);">Secondary Sync Offset:</label>
+          <input id="demoSync" type="range" min="-5" max="5" step="0.2" value="-0.4" />
+          <strong id="demoSyncVal" style="color:var(--accent);min-width:54px;">-0.4s</strong>
+        </div>
+        <div class="tool-field" style="flex:1;min-width:210px;max-width:340px;">
+          <input id="demoFilter" type="search" placeholder="Search aligned cues in either language…" />
+        </div>
+      </div>
+
+      <div class="cue-preview-list" id="demoOut"></div>
+    </section>
+
+    <div class="section-head">
+      <h2>Frequently Asked Questions</h2>
+    </div>
+    <section class="faq-grid">
+      <div class="card">
+        <h3>Does Dual Subtitles track my browsing history?</h3>
+        <p>No. Dual Subtitles operates 100% locally on your Mac, iPhone, or iPad. Subtitle parsing, alignment, transcript search, flashcards, and exports never leave your device.</p>
+      </div>
+      <div class="card">
+        <h3>Which sites and subtitle files are supported?</h3>
+        <p>Works across desktop and mobile <code>m.youtube.com</code> (including auto-translation on single-track videos), HTML5 <code>textTracks</code>, and any local <code>.srt</code> or <code>.vtt</code> files.</p>
+      </div>
+      <div class="card">
+        <h3>Is Dual Subtitles a one-time purchase?</h3>
+        <p>Yes. Dual Subtitles for Safari is a single one-time Universal Purchase ($4.99) covering macOS, iOS, and iPadOS with no recurring fees — and includes both the Safari Extension and native Companion App.</p>
+      </div>
+    </section>
+
+    <footer class="site">
+      <div>
+        <a href="./">Home</a>
+        <a href="#aligner-demo">SRT/VTT Aligner</a>
         <a href="support.html">Support</a>
         <a href="privacy.html">Privacy Policy</a>
       </div>
-    </div>
-  </footer>
+      <div>© 2026 Dual Subtitles for Safari. All rights reserved.</div>
+    </footer>
+  </div>
+
+  <script>
+    function parseTs(raw) {
+      const m = String(raw || '').trim().match(/^(?:(\d{1,3}):)?(\d{1,2}):(\d{2})(?:[.,](\d{1,3}))?$/);
+      if (!m) return null;
+      const h = m[1] ? parseInt(m[1], 10) : 0;
+      const min = parseInt(m[2], 10);
+      const sec = parseInt(m[3], 10);
+      const ms = parseInt((m[4] || '0').padEnd(3, '0').slice(0, 3), 10);
+      return ((h * 3600 + min * 60 + sec) * 1000) + ms;
+    }
+    function fmtTs(ms, srt) {
+      const s = Math.max(0, Math.round(ms));
+      const h = String(Math.floor(s / 3600000)).padStart(2, '0');
+      const m = String(Math.floor((s % 3600000) / 60000)).padStart(2, '0');
+      const sec = String(Math.floor((s % 60000) / 1000)).padStart(2, '0');
+      const mil = String(s % 1000).padStart(3, '0');
+      return `${h}:${m}:${sec}${srt ? ',' : '.'}${mil}`;
+    }
+    function parseTrack(raw) {
+      const blocks = String(raw || '').replace(/^\uFEFF/, '').replace(/\r\n?/g, '\n').split(/\n{2,}/);
+      const cues = [];
+      for (const b of blocks) {
+        const t = b.trim();
+        if (!t || /^(?:WEBVTT|NOTE\b|STYLE\b)/i.test(t)) continue;
+        const lines = t.split('\n').filter(Boolean);
+        const idx = lines.findIndex((l) => l.includes('-->'));
+        if (idx === -1) continue;
+        const parts = lines[idx].split(/\s*-->\s*/);
+        const startMs = parseTs(parts[0]);
+        const endMs = parseTs((parts[1] || '').split(/\s+/)[0]);
+        const text = lines.slice(idx + 1).join('\n').trim();
+        if (startMs !== null && endMs !== null && text) {
+          cues.push({ startMs, endMs: Math.max(startMs + 400, endMs), text });
+        }
+      }
+      return cues.sort((a, b) => a.startMs - b.startMs);
+    }
+    function alignCues(primary, secondaryRaw, offsetSec) {
+      const delta = Math.round((Number(offsetSec) || 0) * 1000);
+      const secondary = secondaryRaw
+        .map((c) => ({ startMs: Math.max(0, c.startMs + delta), endMs: Math.max(250, c.endMs + delta), text: c.text }))
+        .filter((c) => c.endMs > 0);
+      return primary.map((p) => {
+        const matches = secondary.filter((s) => {
+          const ov = Math.max(0, Math.min(p.endMs, s.endMs) - Math.max(p.startMs, s.startMs));
+          return ov >= 200 || Math.abs(s.startMs - p.startMs) <= 280;
+        });
+        return {
+          startMs: p.startMs,
+          endMs: p.endMs,
+          primaryText: p.text,
+          secondaryText: matches.map((m) => m.text).join(' / '),
+        };
+      });
+    }
+    let latestAligned = [];
+    function renderDemo() {
+      const p = parseTrack(document.getElementById('demoPrimary').value);
+      const s = parseTrack(document.getElementById('demoSecondary').value);
+      const offset = parseFloat(document.getElementById('demoSync').value) || 0;
+      const q = (document.getElementById('demoFilter').value || '').trim().toLowerCase();
+      document.getElementById('demoSyncVal').textContent = `${offset > 0 ? '+' : ''}${offset.toFixed(1)}s`;
+      latestAligned = alignCues(p, s, offset);
+      const filtered = q
+        ? latestAligned.filter((c) => c.primaryText.toLowerCase().includes(q) || c.secondaryText.toLowerCase().includes(q))
+        : latestAligned;
+      const out = document.getElementById('demoOut');
+      out.textContent = '';
+      if (filtered.length === 0) {
+        const empty = document.createElement('div');
+        empty.className = 'cue-row';
+        empty.textContent = 'No matching cues found. Edit the SRT/VTT boxes or clear your search filter.';
+        out.appendChild(empty);
+        return;
+      }
+      for (const cue of filtered) {
+        const row = document.createElement('div');
+        row.className = 'cue-row';
+        const ts = document.createElement('span');
+        ts.className = 'cue-ts';
+        ts.textContent = `${fmtTs(cue.startMs, false).slice(3, 8)} → ${fmtTs(cue.endMs, false).slice(3, 8)}`;
+        const body = document.createElement('div');
+        const pEl = document.createElement('div');
+        pEl.className = 'cue-p';
+        pEl.textContent = cue.primaryText;
+        const sEl = document.createElement('div');
+        sEl.className = 'cue-s';
+        sEl.textContent = cue.secondaryText || '(No overlapping secondary cue at this offset)';
+        body.appendChild(pEl);
+        body.appendChild(sEl);
+        row.appendChild(ts);
+        row.appendChild(body);
+        out.appendChild(row);
+      }
+    }
+    ['demoPrimary', 'demoSecondary', 'demoSync', 'demoFilter'].forEach((id) => {
+      document.getElementById(id).addEventListener('input', renderDemo);
+    });
+    document.getElementById('btnExportMerged').addEventListener('click', () => {
+      const srt = latestAligned
+        .map((c, i) => `${i + 1}\n${fmtTs(c.startMs, true)} --> ${fmtTs(c.endMs, true)}\n${c.primaryText}${c.secondaryText ? '\n' + c.secondaryText : ''}`)
+        .join('\n\n') + '\n';
+      const blob = new Blob([srt], { type: 'text/plain;charset=utf-8' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = 'dual-subtitles-aligned.srt';
+      document.body.appendChild(a);
+      a.click();
+      a.remove();
+      setTimeout(() => URL.revokeObjectURL(url), 1000);
+    });
+    renderDemo();
+  </script>
 </body>
 </html>

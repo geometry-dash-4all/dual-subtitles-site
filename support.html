@@ -1,67 +1,72 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Support — Dual Subtitles for Safari</title>
-  <link rel="stylesheet" href="style.css">
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Support &amp; Safari Setup — Dual Subtitles for Safari</title>
+  <meta name="description" content="Setup guide, shadowing hotkeys, transcript search, and customer support for Dual Subtitles for Safari on Mac, iPhone, and iPad." />
+  <link rel="canonical" href="https://geometry-dash-4all.github.io/dual-subtitles-site/support.html" />
+  <link rel="icon" type="image/png" href="icon.png" />
+  <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <header class="nav">
-    <div class="container nav-inner">
-      <a class="brand" href="index.html">
-        <img src="icon.png" alt="Dual Subtitles for Safari icon" class="brand-img">
+  <div class="wrap">
+    <header class="nav">
+      <a class="nav-brand" href="./">
+        <img src="icon.png" alt="Dual Subtitles icon" />
         <span>Dual Subtitles</span>
       </a>
       <nav class="nav-links">
-        <a href="index.html">Home</a>
-        <a href="support.html">Support</a>
-        <a href="privacy.html">Privacy Policy</a>
+        <a href="./">Home</a>
+        <a href="./#aligner-demo">SRT/VTT Aligner</a>
+        <a href="support.html" class="active">Support</a>
+        <a href="privacy.html">Privacy</a>
       </nav>
-    </div>
-  </header>
+    </header>
+  </div>
 
-  <main class="section">
-    <div class="container prose">
-      <h1>Support — Dual Subtitles for Safari</h1>
-      <p>Need help enabling the Safari extension, loading local <code>.srt</code> / <code>.vtt</code> subtitle tracks, or exporting flashcards to Anki? Follow the quick steps below or open a support ticket anytime.</p>
+  <main class="prose" id="install">
+    <h1>Support &amp; Quick Setup</h1>
+    <p>Need help enabling Dual Subtitles in Safari, loading local <code>.srt</code> / <code>.vtt</code> subtitle tracks, searching transcripts, or exporting flashcards to Anki TSV and Study Notes Markdown? Everything you need is right here.</p>
 
-      <h2>1. Enable the Extension in Safari</h2>
-      <ul>
-        <li><strong>On Mac:</strong> Launch <strong>Dual Subtitles</strong>, open the <strong>Safari Setup</strong> tab, click <em>Open Safari Extension Settings…</em>, enable <strong>Dual Subtitles for Safari</strong>, and allow website access.</li>
-        <li><strong>On iPhone &amp; iPad:</strong> Open <strong>Settings → Apps → Safari → Extensions → Dual Subtitles</strong>, turn on <strong>Allow Extension</strong>, and allow access for the video sites you study on.</li>
-      </ul>
+    <h2>1. Enable Dual Subtitles on Mac (macOS Safari)</h2>
+    <ol>
+      <li>Open the <strong>Dual Subtitles</strong> app from your Applications folder.</li>
+      <li>Open the <strong>Safari Setup</strong> tab and click <strong>Open Safari Extension Settings…</strong>.</li>
+      <li>Check the box next to <strong>Dual Subtitles for Safari</strong> and allow website access.</li>
+      <li>Play any captioned video in Safari and click the Dual Subtitles toolbar icon to pick your Primary &amp; Secondary languages.</li>
+    </ol>
 
-      <h2>2. Watching with Dual Subtitles, Mobile Safari &amp; Sync Offset</h2>
-      <ul>
-        <li>Open any captioned desktop or mobile <code>m.youtube.com</code> video or HTML5 video in Safari and click the <strong>Dual Subtitles</strong> toolbar button to select your Primary and Secondary languages. Even if a video only has one native subtitle track, Dual Subtitles automatically loads a translated secondary track.</li>
-        <li>Use the <strong>Secondary Sync Offset</strong> slider (<code>-5.0s</code> to <code>+5.0s</code> in <code>0.2s</code> steps) or the on-player <code>-0.2s</code> / <code>+0.2s</code> buttons whenever an external <code>.srt</code> or <code>.vtt</code> file is slightly out of sync.</li>
-        <li>To attach your own subtitle files on any HTML5 video, click <strong>Load Local .SRT / .VTT</strong> in the popover or tap <strong>+ SRT</strong> on the subtle player control bar.</li>
-        <li>To merge two separate <code>.srt</code> or <code>.vtt</code> files into one bilingual file offline, use the <strong>SRT / VTT Merger</strong> tab in the native Dual Subtitles app.</li>
-      </ul>
+    <h2>2. Enable Dual Subtitles on iPhone &amp; iPad (iOS / iPadOS Safari)</h2>
+    <ol>
+      <li>Open Apple <strong>Settings</strong> → <strong>Apps</strong> → <strong>Safari</strong> → <strong>Extensions</strong>.</li>
+      <li>Tap <strong>Dual Subtitles for Safari</strong>, turn on <strong>Allow Extension</strong>, and allow access for the video sites you study on.</li>
+      <li>Open any desktop or mobile <code>m.youtube.com</code> video or HTML5 video in Safari, tap the Extensions icon in the address bar, and choose <strong>Dual Subtitles</strong>.</li>
+    </ol>
 
-      <h2>3. Shadowing Hotkeys &amp; Vocabulary Flashcards</h2>
-      <ul>
-        <li><span class="kbd">A</span> Previous subtitle line • <span class="kbd">R</span> Repeat current line • <span class="kbd">D</span> Next subtitle line</li>
-        <li><span class="kbd">L</span> Toggle A-B loop on the active cue • <span class="kbd">S</span> Toggle Smart Auto-Pause after each cue</li>
-        <li><span class="kbd">⌥ ⇧ D</span> Toggle dual-subtitle overlay • <span class="kbd">⌥ ⇧ T</span> Toggle interactive bilingual transcript sidebar</li>
-        <li>Click or tap any word in a subtitle line to pause automatically, attach a note, and save it to your local deck. Export all saved cards anytime as Anki-ready UTF-8 CSV or TSV.</li>
-      </ul>
+    <h2>3. Transcript Search, Sync Offset &amp; Exports</h2>
+    <ul>
+      <li><strong>Live Transcript Search:</strong> Open the <strong>Transcript Sidebar</strong> (or right-click a video and choose <em>Open Transcript Search</em>) to filter bilingual cues by word or timestamp and click any row to jump cleanly.</li>
+      <li><strong>Secondary Sync Offset:</strong> Adjust <code>-5.0s</code> to <code>+5.0s</code> in <code>0.2s</code> steps in the <strong>Subtitles</strong> tab whenever external subtitle tracks drift slightly out of sync.</li>
+      <li><strong>Anki TSV, CSV &amp; Study Notes (.md):</strong> Open the <strong>Vocab &amp; Export</strong> tab to export saved words, notes, paired sentences, and timestamps as Anki TSV, CSV, or clean Study Notes <code>.md</code>.</li>
+      <li><strong>Shadowing Hotkeys:</strong> <span class="kbd">A</span> Previous cue • <span class="kbd">R</span> Repeat cue • <span class="kbd">D</span> Next cue • <span class="kbd">L</span> A-B Loop • <span class="kbd">S</span> Auto-Pause at cue end.</li>
+    </ul>
 
-      <h2>Contact Support</h2>
-      <p>Have a question, language request, or bug report? Submit an issue directly on our public support tracker and we will respond promptly:<br>
-      <a href="https://github.com/geometry-dash-4all/dual-subtitles-site/issues/new" rel="noopener">Open a Support Ticket on GitHub →</a></p>
-    </div>
+    <h2>4. Contact Support</h2>
+    <p>Have a question, language request, or bug report? Submit a ticket on our public support tracker and we will respond promptly:<br />
+      <a href="https://github.com/geometry-dash-4all/dual-subtitles-site/issues/new" rel="noopener"><strong>Open a Support Ticket on GitHub →</strong></a>
+    </p>
   </main>
 
-  <footer class="footer">
-    <div class="container footer-inner">
-      <span>© 2026 Dual Subtitles for Safari</span>
-      <div class="footer-links">
-        <a href="index.html">Home</a>
+  <div class="wrap">
+    <footer class="site">
+      <div>
+        <a href="./">Home</a>
         <a href="privacy.html">Privacy Policy</a>
+        <a href="https://github.com/geometry-dash-4all/dual-subtitles-site/issues/new" rel="noopener">Support Tracker</a>
       </div>
-    </div>
-  </footer>
+      <div>© 2026 Dual Subtitles for Safari.</div>
+    </footer>
+  </div>
 </body>
 </html>
